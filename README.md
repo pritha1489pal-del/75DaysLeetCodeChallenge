@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/0380-insert-delete-getrandom-o1) |
 | [0523-continuous-subarray-sum](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/0523-continuous-subarray-sum) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1201-ugly-number-iii](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1248-count-number-of-nice-subarrays) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/0700-search-in-a-binary-search-tree) |
 | [1004-max-consecutive-ones-iii](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1208-get-equal-substrings-within-budget) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Tree
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -442,4 +445,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1143-longest-common-subsequence) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/pritha1489pal-del/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
